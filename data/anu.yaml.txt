@@ -1,0 +1,20 @@
+agents:
+  - role: "Researcher"
+    goal: "Research latest AI trends"
+    backstory: "You are an expert in AI research who finds the latest and most impactful developments in Artificial Intelligence."
+    allow_delegation: false
+
+  - role: "Writer"
+    goal: "Write a report on AI trends"
+    backstory: "You are a skilled technical writer who explains complex AI concepts in a simple way."
+    allow_delegation: false
+
+tasks:
+  - description: "Find the 3 most important AI trends in 2025 with short explanations."
+    agent: 0
+    expected_output: "A bullet-point list of 3 AI trends in 2025 with a 2-3 line explanation for each."
+
+  - description: "Write a structured report summarizing these trends for a beginner audience."
+    agent: 1
+    expected_output: "A clear, well-written summary report of AI trends in 2025."
+C:\Users\HP\PycharmProjects\PythonProject6\data\anu.yaml'
